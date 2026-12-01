@@ -1,0 +1,16 @@
+# ignore root items
+/*
+
+# unignore files
+!LICENSE
+!README.md
+!requirements.txt
+!setup.py
+!.github
+
+# unignore folders
+!stealthkit
+
+# recursively re-ignore
+__pycache__
+*.egg-info
