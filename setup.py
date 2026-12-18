@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="stealthkit",
-    version="1.1.1",
+    version="1.1.2",
     author="Anil Sardiwal",
     author_email="theonlyanil@gmail.com",
     license_files=('LICENSE',),
