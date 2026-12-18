@@ -1,16 +1,30 @@
-MIT License
+Non-Commercial License
 
-Copyright (c) 2024
+Copyright (c) 2024 Anil Sardiwal. All rights reserved.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. PERMITTED USE. The Software may be used only for:
+   (a) personal use;
+   (b) non-commercial use;
+   (c) educational use (teaching, learning, coursework, academic study); and
+   (d) scientific or academic research use.
+
+2. COMMERCIAL USE PROHIBITED. Any other use, including use by or on behalf of
+   a for-profit organization in the course of its business, use in or for a
+   commercial product or service, use to generate revenue, and selling,
+   sublicensing, or offering the Software or derivative works for a fee, is
+   NOT permitted under this license.
+
+3. COMMERCIAL LICENSING. For commercial use, a separate commercial license
+   is required. Please contact the author, Anil Sardiwal, using the contact
+   details listed in this package's metadata (PyPI project page), to obtain one.
+
+4. ATTRIBUTION. The above copyright notice and this license must be included
+   in all copies or substantial portions of the Software, including modified
+   versions.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -18,4 +32,4 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE. 
+SOFTWARE.
